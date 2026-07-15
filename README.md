@@ -1,6 +1,6 @@
 # Website Resmi Kelas — PHP Native
 
-Website kelas full PHP native (tanpat framework), siap upload ke shared hosting/cPanel.
+website kelas full PHP native (tanpat framework), siap upload ke shared hosting/cPanel.
 
 ## Teknologi
 - PHP 8.x native, PDO MySQL
